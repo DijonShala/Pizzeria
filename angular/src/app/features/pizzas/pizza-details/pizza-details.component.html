@@ -1,0 +1,36 @@
+@if (pizza) {
+  <div class="card mx-auto my-4" style="max-width: 600px">
+    <img
+      src="/{{ pizza.id }}.png"
+      class="card-img-top"
+      alt="{{ pizza.name }}"
+      onerror="this.src = '/pizza-placeholder.png'"
+    />
+
+    <div class="card-body">
+      <h2 class="card-title">{{ pizza.name }}</h2>
+
+      <p class="card-text">
+        {{ pizza.description || 'No description available' }}
+      </p>
+
+      <p class="fw-bold fs-5">
+        {{ pizza.price | currency: '€' : 'symbol' : '1.2-2' }}
+      </p>
+
+      @if (isLogged) {
+        <div class="d-flex gap-2 mt-3">
+          <a
+            class="btn btn-primary"
+            [routerLink]="['/pizzas', pizza.id, 'edit']"
+            routerLinkActive="active"
+          >
+            Update
+          </a>
+
+          <button class="btn btn-danger" (click)="deletePizza()">Delete</button>
+        </div>
+      }
+    </div>
+  </div>
+}

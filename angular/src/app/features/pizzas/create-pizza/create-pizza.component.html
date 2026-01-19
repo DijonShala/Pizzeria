@@ -1,0 +1,58 @@
+<div class="card mx-auto" style="max-width: 500px">
+  <div class="card-body">
+    <h5 class="card-title mb-3">Create Pizza</h5>
+
+    <form [formGroup]="pizzaForm" (ngSubmit)="createPizza()">
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input
+          type="text"
+          formControlName="name"
+          class="form-control"
+          placeholder="Pizza name"
+        />
+        @if (
+          pizzaForm.controls['name'].invalid &&
+          pizzaForm.controls['name'].touched
+        ) {
+          <div class="text-danger">Name is required</div>
+        }
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea
+          formControlName="description"
+          class="form-control"
+          placeholder="Description"
+        ></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Price</label>
+        <input
+          type="number"
+          formControlName="price"
+          class="form-control"
+          placeholder="Price"
+        />
+        @if (
+          pizzaForm.controls['price'].invalid &&
+          pizzaForm.controls['price'].touched
+        ) {
+          <div class="text-danger">Price is required</div>
+        }
+      </div>
+
+      <button type="submit" class="btn btn-success">Create Pizza</button>
+    </form>
+
+    @if (successMessage) {
+      <div class="alert alert-success mt-3">{{ successMessage }}</div>
+    }
+
+    @if (errorMessage) {
+      <div class="alert alert-danger mt-3">{{ errorMessage }}</div>
+    }
+  </div>
+</div>

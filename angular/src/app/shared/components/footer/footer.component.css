@@ -1,0 +1,16 @@
+footer {
+  background-color: #fff3e6;
+  color: #4b2e1e;
+  font-family: 'Garamond', serif;
+  font-size: 0.9rem;
+  border-top: 3px solid #e76f51;
+}
+
+footer a {
+  color: #4b2e1e;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #e76f51;
+}

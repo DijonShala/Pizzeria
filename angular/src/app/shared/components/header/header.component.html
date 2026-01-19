@@ -1,0 +1,23 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+  <a class="navbar-brand d-flex align-items-center" routerLink="/">
+    <i class="bi bi-pizza-fill fs-2 me-2" style="color: #fff8f0"></i>
+    <span class="fw-bold">Pizzeria</span>
+  </a>
+
+  <div class="ms-auto d-flex gap-2">
+    <a routerLink="/login" class="btn btn-outline-light" *ngIf="!isLoggedIn()"
+      >Login</a
+    >
+    <a routerLink="/register" class="btn btn-warning" *ngIf="!isLoggedIn()"
+      >Register</a
+    >
+
+    <a routerLink="/create-pizza" class="btn btn-success" *ngIf="isLoggedIn()">
+      Create Pizza
+    </a>
+
+    <button class="btn btn-danger" *ngIf="isLoggedIn()" (click)="logout()">
+      Logout
+    </button>
+  </div>
+</nav>

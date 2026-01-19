@@ -1,0 +1,51 @@
+.card img.card-img-top {
+  border-bottom: 2px solid #f4a261;
+  object-fit: cover;
+  max-height: 300px;
+}
+
+.card-body h2.card-title {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  color: #e63946;
+}
+
+.card-body p.card-text {
+  font-family: 'Garamond', serif;
+  color: #6b4b3b;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-body .fw-bold.fs-5 {
+  color: #2a9d8f;
+  font-family: 'Garamond', serif;
+}
+
+.card-body .btn-primary {
+  background-color: #e76f51;
+  border-color: #e76f51;
+  color: #fff8f0;
+  font-family: 'Garamond', serif;
+  font-weight: 600;
+  border-radius: 0.5rem;
+}
+
+.card-body .btn-primary:hover {
+  background-color: #c14438;
+  border-color: #c14438;
+}
+
+.card-body .btn-danger {
+  background-color: #e63946;
+  border-color: #e63946;
+  color: #fff8f0;
+  font-family: 'Garamond', serif;
+  font-weight: 600;
+  border-radius: 0.5rem;
+}
+
+.card-body .btn-danger:hover {
+  background-color: #b32a37;
+  border-color: #b32a37;
+}

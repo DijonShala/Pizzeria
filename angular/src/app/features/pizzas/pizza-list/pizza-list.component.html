@@ -1,0 +1,13 @@
+@if (loading) {
+  <div class="text-center my-5">Loading pizzas...</div>
+} @else if (pizzas.length > 0) {
+  <div class="row g-3">
+    @for (pizza of pizzas; track pizza.id) {
+      <div class="col-md-4">
+        <app-pizza-card [pizza]="pizza" />
+      </div>
+    }
+  </div>
+} @else {
+  <div class="text-center my-5">No pizzas available.</div>
+}

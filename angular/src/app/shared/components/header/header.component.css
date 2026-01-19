@@ -1,0 +1,50 @@
+.navbar {
+  background-color: #8b0000 !important;
+  font-family: 'Pacifico', cursive;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .navbar-brand span {
+  font-size: 1.5rem;
+  color: #fff8f0;
+}
+
+.navbar .btn {
+  font-family: 'Garamond', serif;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-light {
+  color: #fff8f0;
+  border-color: #fff8f0;
+}
+
+.navbar .btn-outline-light:hover {
+  background-color: #fff8f0;
+  color: #8b0000;
+}
+
+.navbar .btn-warning {
+  background-color: #f4a261;
+  border-color: #f4a261;
+  color: #4b2e1e;
+}
+
+.navbar .btn-warning:hover {
+  background-color: #e76f51;
+  border-color: #e76f51;
+  color: #fff8f0;
+}
+
+.navbar .btn-success {
+  background-color: #2a9d8f;
+  border-color: #2a9d8f;
+}
+
+.navbar .btn-danger {
+  background-color: #e63946;
+  border-color: #e63946;
+}

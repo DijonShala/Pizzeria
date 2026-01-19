@@ -1,0 +1,66 @@
+.card {
+  background-color: #fff8f0;
+  border: 2px solid #f4a261;
+  border-radius: 1rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+  color: #e63946;
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  font-family: 'Garamond', serif;
+  font-weight: 600;
+  color: #4b2e1e;
+}
+
+.form-control,
+textarea.form-control {
+  border: 2px solid #f4a261;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-family: 'Garamond', serif;
+}
+
+.form-control:focus,
+textarea.form-control:focus {
+  border-color: #e76f51;
+  box-shadow: 0 0 5px rgba(231, 111, 81, 0.5);
+}
+
+button.btn-success {
+  background-color: #2a9d8f;
+  border-color: #2a9d8f;
+  color: #fff8f0;
+  font-family: 'Garamond', serif;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+button.btn-success:hover {
+  background-color: #21867a;
+  border-color: #21867a;
+}
+
+.alert-success {
+  background-color: #2a9d8f;
+  color: #fff8f0;
+  border-radius: 0.5rem;
+  border: none;
+  font-family: 'Garamond', serif;
+}
+
+.alert-danger {
+  background-color: #f4a261;
+  color: #4b2e1e;
+  border-radius: 0.5rem;
+  border: none;
+  font-family: 'Garamond', serif;
+}
